@@ -1,0 +1,28 @@
+groupes:
+  - glsi
+  - direction
+
+utilisateurs:
+  bouki:
+    groupes: [glsi]
+  toto:
+    groupes: [glsi]
+  dg:
+    groupes: [glsi, direction]
+
+partages:
+  projets:
+    chemin: /srv/samba/projets
+    chiffrement: false
+    acces:
+      glsi: rw
+  direction:
+    chemin: /srv/samba/direction
+    chiffrement: true
+    acces:
+      direction: rw
+  homes:
+    chemin: /srv/samba/homes
+    chiffrement: false
+    acces:
+      proprietaire: rw
