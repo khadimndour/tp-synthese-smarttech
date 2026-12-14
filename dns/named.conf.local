@@ -1,0 +1,14 @@
+zone "glsi.local" {
+    type master;
+    file "/etc/bind/zones/db.glsi";
+};
+
+zone "glsi.lan" {
+    type master;
+    file "/etc/bind/db.glsi.lan";
+};
+
+zone "56.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/db.56.168.192";
+};

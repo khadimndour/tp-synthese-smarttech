@@ -1,0 +1,11 @@
+[Unit]
+Description=noVNC sur la carte Host-only
+After=vnc-glsi.service network-online.target
+Requires=vnc-glsi.service
+
+[Service]
+ExecStart=/usr/bin/websockify --web=/usr/share/novnc 192.168.56.10:6080 localhost:5905
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

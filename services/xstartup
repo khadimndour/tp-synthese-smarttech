@@ -1,0 +1,12 @@
+#!/bin/sh
+unset SESSION_MANAGER
+unset DBUS_SESSION_BUS_ADDRESS
+[ -r "$HOME/.Xresources" ] && xrdb "$HOME/.Xresources"
+exec dbus-launch --exit-with-session sh -c '
+xsetroot -solid "#2e3440"
+xfwm4 --compositor=off &
+xfsettingsd &
+xfce4-panel &
+xfdesktop &
+exec xterm
+'

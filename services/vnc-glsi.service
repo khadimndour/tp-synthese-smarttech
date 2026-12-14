@@ -1,0 +1,13 @@
+[Unit]
+Description=TigerVNC pour alioune21 (local uniquement)
+After=network.target
+
+[Service]
+Type=forking
+User=alioune21
+ExecStartPre=-/usr/bin/vncserver -kill :5
+ExecStart=/usr/bin/vncserver :5 -localhost yes -geometry 1280x800
+ExecStop=/usr/bin/vncserver -kill :5
+
+[Install]
+WantedBy=multi-user.target
