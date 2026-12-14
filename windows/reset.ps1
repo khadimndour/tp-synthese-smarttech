@@ -30,3 +30,5 @@ Get-DnsClientNrptRule | Where-Object { $_.Namespace -contains ".glsi.lan" } |
 Set-SmbServerConfiguration -RequireSecuritySignature $false -Force
 
 Write-Host "PC remis en état."
+$idx = (Get-NetIPAddress -IPAddress 192.168.56.1 -ErrorAction SilentlyContinue).InterfaceIndex
+if ($idx) { Set-NetConnectionProfile -InterfaceIndex $idx -NetworkCategory Public }

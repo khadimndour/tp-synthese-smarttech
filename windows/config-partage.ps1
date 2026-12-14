@@ -4,11 +4,11 @@ $user    = "dgwin"
 $dossier = "C:\Direction"
 $partage = "Direction"
 
-# Sécurité SMB : SMBv1 désactivé, signature obligatoire
+# SÃ©curitÃ© SMB : SMBv1 dÃ©sactivÃ©, signature obligatoire
 Set-SmbServerConfiguration -EnableSMB1Protocol $false -Force
 Set-SmbServerConfiguration -RequireSecuritySignature $true -Force
 
-# Groupe et utilisateur (le mot de passe est demandé, jamais écrit ici)
+# Groupe et utilisateur (le mot de passe est demandÃ©, jamais Ã©crit ici)
 if (-not (Get-LocalGroup -Name $groupe -ErrorAction SilentlyContinue)) {
   New-LocalGroup -Name $groupe
 }
@@ -27,8 +27,8 @@ if (-not (Get-SmbShare -Name $partage -ErrorAction SilentlyContinue)) {
   New-SmbShare -Name $partage -Path $dossier -FullAccess $groupe -EncryptData $true
 }
 
-# Résolution des noms glsi.lan
+# RÃ©solution des noms glsi.lan
 if (-not (Get-DnsClientNrptRule | Where-Object { $_.Namespace -contains ".glsi.lan" })) {
   Add-DnsClientNrptRule -Namespace ".glsi.lan" -NameServers "192.168.56.10"
 }
-Write-Host "Configuration terminée."
+Write-Host "Configuration terminÃ©e."
