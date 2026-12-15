@@ -1,0 +1,10 @@
+﻿Les nouvelles connexions seront mémorisées.
+
+
+État         Local     Distant                   Réseau
+
+-------------------------------------------------------------------------------
+OK                     \\fichiers.glsi.lan\projets 
+                                                Microsoft Windows Network
+La commande s'est terminée correctement.
+

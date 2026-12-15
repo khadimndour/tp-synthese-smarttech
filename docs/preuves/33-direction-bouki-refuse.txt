@@ -1,0 +1,1 @@
+﻿net use \\fichiers.glsi.lan\direction /user:bouki  ->  Erreur systeme 5 : Acces refuse
