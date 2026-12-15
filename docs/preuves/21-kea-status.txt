@@ -1,0 +1,21 @@
+● kea-dhcp4-server.service - Kea IPv4 DHCP daemon
+     Loaded: loaded (/lib/systemd/system/kea-dhcp4-server.service; enabled; vendor preset: enabled)
+     Active: active (running) since Tue 2026-12-15 22:36:19 GMT; 19min ago
+       Docs: man:kea-dhcp4(8)
+   Main PID: 5867 (kea-dhcp4)
+      Tasks: 5 (limit: 4540)
+     Memory: 2.7M
+        CPU: 807ms
+     CGroup: /system.slice/kea-dhcp4-server.service
+             └─5867 /usr/sbin/kea-dhcp4 -c /etc/kea/kea-dhcp4.conf
+
+des 15 22:36:19 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:36:19.995 INFO  [kea-dhcp4.dhcpsrv/5867.124283368566400] DHCPSRV_MEMFILE_DB opening memory file lease database: lfc-interval=3600 type=memfile universe=4
+des 15 22:36:19 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:36:19.997 INFO  [kea-dhcp4.dhcpsrv/5867.124283368566400] DHCPSRV_MEMFILE_LEASE_FILE_LOAD loading leases from file /var/lib/kea/kea-leases4.csv.2
+des 15 22:36:19 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:36:19.998 INFO  [kea-dhcp4.dhcpsrv/5867.124283368566400] DHCPSRV_MEMFILE_LEASE_FILE_LOAD loading leases from file /var/lib/kea/kea-leases4.csv
+des 15 22:36:20 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:36:20.000 INFO  [kea-dhcp4.dhcpsrv/5867.124283368566400] DHCPSRV_MEMFILE_LFC_SETUP setting up the Lease File Cleanup interval to 3600 sec
+des 15 22:36:20 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:36:20.007 WARN  [kea-dhcp4.dhcp4/5867.124283368566400] DHCP4_MULTI_THREADING_INFO enabled: no, number of threads: 0, queue size: 0
+des 15 22:36:20 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:36:20.008 INFO  [kea-dhcp4.dhcp4/5867.124283368566400] DHCP4_STARTED Kea DHCPv4 server version 2.0.2 started
+des 15 22:38:16 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:38:16.345 INFO  [kea-dhcp4.leases/5867.124283368566400] DHCP4_INIT_REBOOT [hwtype=1 00:0c:29:9e:ed:59], cid=[01:00:0c:29:9e:ed:59], tid=0xd77d7f58: client is in INIT-REBOOT state and requests address 192.168.56.50
+des 15 22:38:18 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:38:18.355 INFO  [kea-dhcp4.leases/5867.124283368566400] DHCP4_LEASE_ADVERT [hwtype=1 00:0c:29:9e:ed:59], cid=[01:00:0c:29:9e:ed:59], tid=0x67580da7: lease 192.168.56.50 will be advertised
+des 15 22:38:18 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:38:18.366 INFO  [kea-dhcp4.leases/5867.124283368566400] DHCP4_LEASE_ALLOC [hwtype=1 00:0c:29:9e:ed:59], cid=[01:00:0c:29:9e:ed:59], tid=0x67580da7: lease 192.168.56.50 has been allocated for 3600 seconds
+des 15 22:53:18 aliouneseck kea-dhcp4[5867]: 2026-12-15 22:53:18.349 INFO  [kea-dhcp4.leases/5867.124283368566400] DHCP4_LEASE_ALLOC [hwtype=1 00:0c:29:9e:ed:59], cid=[01:00:0c:29:9e:ed:59], tid=0xf80f35c0: lease 192.168.56.50 has been allocated for 3600 seconds

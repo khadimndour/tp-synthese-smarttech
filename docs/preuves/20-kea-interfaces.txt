@@ -1,0 +1,6 @@
+1-{
+2-  "Dhcp4": {
+3:    "interfaces-config": {
+4:      "interfaces": [ "ens37" ]
+5-    },
+6-    "control-socket": {

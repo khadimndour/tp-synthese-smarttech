@@ -1,0 +1,6 @@
+Link 2 (ens33)
+    Current Scopes: DNS
+         Protocols: +DefaultRoute +LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
+Current DNS Server: 192.168.56.10
+       DNS Servers: 192.168.56.10
+        DNS Domain: glsi.lan

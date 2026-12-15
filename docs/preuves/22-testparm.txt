@@ -1,0 +1,40 @@
+# Global parameters
+[global]
+	bind interfaces only = Yes
+	disable netbios = Yes
+	interfaces = 192.168.56.10/24
+	log file = /var/log/samba/log.%m
+	max log size = 1000
+	restrict anonymous = 2
+	server min protocol = SMB3
+	server signing = required
+	server string = SMARTTECH srv
+	smb ports = 445
+	workgroup = GLSI
+	idmap config * : backend = tdb
+
+
+[projets]
+	create mask = 0660
+	directory mask = 02770
+	path = /srv/samba/projets
+	read only = No
+	valid users = @glsi
+
+
+[direction]
+	create mask = 0660
+	directory mask = 02770
+	path = /srv/samba/direction
+	read only = No
+	server smb encrypt = required
+	valid users = @direction
+
+
+[homes]
+	browseable = No
+	comment = Dossier personnel
+	create mask = 0600
+	directory mask = 0700
+	read only = No
+	valid users = %S

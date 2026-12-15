@@ -1,0 +1,60 @@
+
+== DHCP ==
+[OK] adresse 192.168.56.50 recue par DHCP
+[OK] serveur DNS 192.168.56.10 recu par DHCP
+[OK] domaine glsi.lan recu par DHCP
+
+== DNS ==
+[OK] srv.glsi.lan -> 192.168.56.10
+[OK] pc-win.glsi.lan -> 192.168.56.1
+[OK] cli-linux.glsi.lan -> 192.168.56.50
+[OK] alias fichiers.glsi.lan -> srv
+[OK] alias bureau.glsi.lan -> srv
+[OK] inverse 192.168.56.10 -> srv.glsi.lan
+[OK] inverse 192.168.56.1 -> pc-win.glsi.lan
+[OK] inverse 192.168.56.50 -> cli-linux.glsi.lan
+
+== SSH ==
+[OK] connexion SSH par cle
+[OK] connexion SSH par mot de passe refusee
+
+== Ports ==
+[OK] port 22 (SSH) ouvert sur 192.168.56.10
+[OK] port 53 (DNS) ouvert sur 192.168.56.10
+[OK] port 445 (SMB) ouvert sur 192.168.56.10
+[OK] port 3389 (RDP) ouvert sur 192.168.56.10
+[OK] port 6080 (noVNC) ouvert sur 192.168.56.10
+[OK] port 139 (NetBIOS) ferme
+[OK] Samba n'ecoute que sur 192.168.56.10:445
+
+== Matrice des droits et acces invite ==
+   [OK] bouki s'authentifie (temoin)
+   [OK] bouki lit projets
+   [OK] bouki ecrit sur projets
+   [OK] bouki refuse sur direction
+   [OK] bouki accede a son home
+   [OK] toto s'authentifie (temoin)
+   [OK] toto lit projets
+   [OK] toto ecrit sur projets
+   [OK] toto refuse sur direction
+   [OK] toto accede a son home
+   [OK] dg s'authentifie (temoin)
+   [OK] dg lit projets
+   [OK] dg ecrit sur projets
+   [OK] dg lit direction
+   [OK] dg ecrit sur direction
+   [OK] dg accede a son home
+   [OK] acces anonyme refuse sur projets
+   [OK] acces guest refuse sur projets
+   [OK] acces anonyme refuse sur direction
+   [OK] acces guest refuse sur direction
+   
+   20/20 tests reussis
+[OK] matrice des droits + refus anonyme/guest (test-matrice.py)
+
+== Chiffrement ==
+[OK] dg accede a direction avec chiffrement
+[OK] dg accede a projets sans chiffrement (temoin)
+[OK] direction refuse un client SMB2 (sans chiffrement possible)
+
+24/24 tests reussis

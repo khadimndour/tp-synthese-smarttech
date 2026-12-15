@@ -1,0 +1,3 @@
+srv.glsi.lan.
+pc-win.glsi.lan.
+cli-linux.glsi.lan.

@@ -1,0 +1,11 @@
+[=] groupe glsi
+[=] groupe direction
+[=] utilisateur bouki
+[=] compte Samba bouki
+[=] utilisateur toto
+[=] compte Samba toto
+[=] utilisateur dg
+[=] compte Samba dg
+[=] dossier /srv/samba/projets -> groupe glsi, 2770
+[=] dossier /srv/samba/direction -> groupe direction, 2770
+[=] smb.conf

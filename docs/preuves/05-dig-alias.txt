@@ -1,0 +1,4 @@
+fichiers.glsi.lan.	5952	IN	CNAME	srv.glsi.lan.
+srv.glsi.lan.		5952	IN	A	192.168.56.10
+bureau.glsi.lan.	5947	IN	CNAME	srv.glsi.lan.
+srv.glsi.lan.		5947	IN	A	192.168.56.10

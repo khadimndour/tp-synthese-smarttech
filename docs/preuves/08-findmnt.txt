@@ -1,0 +1,2 @@
+TARGET         SOURCE                      FSTYPE OPTIONS
+/mnt/direction //pc-win.glsi.lan/Direction cifs   rw,relatime,vers=3.0,cache=strict,upcall_target=app,username=dgwin,domain=DESKTOP-N99MHU6,uid=0,noforceuid,gid=0,noforcegid,addr=192.168.56.1,file_mode=0755,dir_mode=0755,seal,soft,nounix,serverino,mapposix,rsize=4194304,wsize=4194304,bsize=1048576,echo_interval=60,actimeo=1,closetimeo=1

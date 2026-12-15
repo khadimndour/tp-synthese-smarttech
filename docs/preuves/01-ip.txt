@@ -1,0 +1,4 @@
+2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UNKNOWN group default qlen 1000
+    altname enp2s1
+    inet 192.168.56.50/24 brd 192.168.56.255 scope global dynamic noprefixroute ens33
+       valid_lft 2725sec preferred_lft 2725sec
