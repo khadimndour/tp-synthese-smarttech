@@ -1,4 +1,4 @@
-#Requires -RunAsAdministrator
+﻿#Requires -RunAsAdministrator
 $groupe  = "Direction"
 $user    = "dgwin"
 $dossier = "C:\Direction"
@@ -22,13 +22,14 @@ if (Get-LocalGroup -Name $groupe -ErrorAction SilentlyContinue) {
   Remove-LocalGroup -Name $groupe
 }
 
-# Supprimer la règle DNS
+# Supprimer la regle DNS
 Get-DnsClientNrptRule | Where-Object { $_.Namespace -contains ".glsi.lan" } |
   ForEach-Object { Remove-DnsClientNrptRule -Name $_.Name -Force }
 
-# Remettre la signature SMB par défaut
+# Remettre la signature SMB par defaut
 Set-SmbServerConfiguration -RequireSecuritySignature $false -Force
 
-Write-Host "PC remis en état."
 $idx = (Get-NetIPAddress -IPAddress 192.168.56.1 -ErrorAction SilentlyContinue).InterfaceIndex
-if ($idx) { Set-NetConnectionProfile -InterfaceIndex $idx -NetworkCategory Public }
+if ($idx -and (Get-NetConnectionProfile -InterfaceIndex $idx -ErrorAction SilentlyContinue)) { Set-NetConnectionProfile -InterfaceIndex $idx -NetworkCategory Public }
+Set-NetFirewallRule -Name "FPS-SMB-In-TCP" -RemoteAddress Any -ErrorAction SilentlyContinue
+Write-Host 'PC remis en etat.'
