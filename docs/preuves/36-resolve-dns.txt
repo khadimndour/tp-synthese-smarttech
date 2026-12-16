@@ -1,0 +1,7 @@
+﻿
+Name                                           Type   TTL   Section    IPAddress           
+----                                           ----   ---   -------    ---------           
+srv.glsi.lan                                   A      60480 Answer     192.168.56.10       
+                                                      0                                    
+
+

@@ -1,0 +1,23 @@
+﻿
+
+Name                             : {E846E3C7-7CEC-4A66-9C79-957776DE2CB3}
+Version                          : 2
+Namespace                        : {.glsi.lan}
+IPsecCARestriction               : 
+DirectAccessDnsServers           : 
+DirectAccessEnabled              : False
+DirectAccessProxyType            : 
+DirectAccessProxyName            : 
+DirectAccessQueryIPsecEncryption : 
+DirectAccessQueryIPsecRequired   : 
+NameServers                      : 192.168.56.10
+DnsSecEnabled                    : False
+DnsSecQueryIPsecEncryption       : 
+DnsSecQueryIPsecRequired         : 
+DnsSecValidationRequired         : 
+NameEncoding                     : Disable
+DisplayName                      : 
+Comment                          : 
+
+
+
